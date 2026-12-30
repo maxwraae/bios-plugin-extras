@@ -1,7 +1,19 @@
 {
   "name": "extras",
-  "version": "0.2.0",
-  "description": "The worked examples of the Bios plugin format: a copy-me template, a data plugin (Type IIS enzymes from NEB's chart) and a tools plugin (NCBI search and fetch over MCP).",
+  "version": "0.3.0",
+  "description": "The Bios plugin examples, installable as one plugin: the Type IIS enzymes from typeiis-extras as data, and the NCBI search and fetch tools from ncbi-tools, with a template to copy.",
   "homepage": "https://github.com/maxwraae/bios-plugin-extras",
-  "license": "MIT"
+  "license": "MIT",
+  "data": {
+    "enzymes": [
+      "typeiis-extras/data/enzymes.tsv"
+    ]
+  },
+  "mcp": {
+    "command": "python3",
+    "args": [
+      "ncbi-tools/server.py"
+    ],
+    "env": {}
+  }
 }

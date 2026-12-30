@@ -32,9 +32,14 @@ server, adds it to every agent on the computer as `bios-<name>`. Restart the age
 and restart Bios to see new enzymes. `bios-cli plugin remove <name>` takes the tools out again.
 Instead of `plugin add`, you can copy a folder into the plugin root by hand.
 
-`bios-cli plugin add https://github.com/maxwraae/bios-plugin-extras` with the whole repository's URL
-works, but it installs only the root manifest, `extras`, which adds nothing. Bios reads one plugin
-per folder and does not look inside the subfolders. Add the folders one at a time.
+**Or install the whole repository as one plugin**, `extras`, which carries the Type IIS enzymes of
+`typeiis-extras` and the tools of `ncbi-tools` together:
+
+    bios-cli plugin add https://github.com/maxwraae/bios-plugin-extras
+
+Its root manifest names the files inside the subfolders (`typeiis-extras/data/enzymes.tsv`,
+`ncbi-tools/server.py`), so nothing is duplicated. Use this when you want both; use the per-folder
+lines above when you want one, or when you are copying a folder to start your own.
 
 `bios-cli` is inside the Bios install (Mac: `/Applications/Bios.app/Contents/MacOS/bios-cli`;
 Windows: `%LOCALAPPDATA%\Programs\bios\bios-cli.exe`). Plugin support is new: Bios 1.2.0 and

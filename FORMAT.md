@@ -1,7 +1,8 @@
 # The Bios plugin format
 
-A copy for reference. The authority is the contract page in the Bios repository
-(<https://github.com/maxwraae/bios-native>); where the two differ, the contract page wins.
+A copy for reference. The authority is the Bios contract page,
+<https://usebios.bio/contract> (markdown: <https://usebios.bio/contract.md>); where the two differ,
+the contract page wins.
 
 A plugin is a folder with `bios-plugin.json`:
 

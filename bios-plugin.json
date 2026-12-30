@@ -1,7 +1,7 @@
 {
   "name": "extras",
-  "version": "0.1.0",
-  "description": "The first Bios plugin: a home for the features taken out of the Bios core, starting as a skeleton of the plugin format.",
+  "version": "0.2.0",
+  "description": "The worked examples of the Bios plugin format: a copy-me template, a data plugin (Type IIS enzymes from NEB's chart) and a tools plugin (NCBI search and fetch over MCP).",
   "homepage": "https://github.com/maxwraae/bios-plugin-extras",
   "license": "MIT"
 }
